@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Royal Moments Event Management</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color:white;
+        }
+
+        header{
+            background:#111;
+            padding:20px;
+            text-align:center;
+            font-size:28px;
+            font-weight:bold;
+            letter-spacing:2px;
+        }
+
+        nav{
+            background:#222;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        section{
+            padding:40px;
+        }
+
+        h2{
+            margin-bottom:20px;
+            border-bottom:2px solid white;
+            display:inline-block;
+            padding-bottom:5px;
+        }
+
+        img{
+            width:100%;
+            max-width:500px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        video, audio{
+            margin-top:20px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+            background:white;
+            color:black;
+        }
+
+        table, th, td{
+            border:1px solid black;
+        }
+
+        th, td{
+            padding:10px;
+            text-align:center;
+        }
+
+        form{
+            background:white;
+            color:black;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.5);
+            max-width:600px;
+        }
+
+        input, select, textarea{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border-radius:5px;
+            border:1px solid gray;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+        }
+
+        button{
+            padding:10px 20px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        .submit-btn{
+            background:green;
+            color:white;
+        }
+
+        .reset-btn{
+            background:red;
+            color:white;
+        }
+
+        footer{
+            background:#111;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    Royal Moments Event Management
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#register">Register</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to Royal Moments Event Management. We organize weddings, birthdays,
+        corporate events and cultural celebrations with creativity and perfection.
+    </p>
+
+    <h3>Our Special Events:</h3>
+
+    <ul>
+        <li>Wedding Planning</li>
+        <li>Birthday Parties</li>
+        <li>Corporate Events</li>
+        <li>College Fest</li>
+    </ul>
+
+    <h3>Event Planning Steps:</h3>
+    <ol>
+        <li>Consultation</li>
+        <li>Budget Planning</li>
+        <li>Venue Selection</li>
+        <li>Execution</li>
+    </ol>
+
+    <br>
+    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622" alt="Event Image">
+
+    <br><br>
+    <video width="400" controls>
+        <source src="sample.mp4" type="video/mp4">
+    </video>
+
+    <br>
+    <audio controls>
+        <source src="sample.mp3" type="audio/mp3">
+    </audio>
+
+</section>
+
+<section id="pricing">
+    <h2>Pricing Table</h2>
+
+    <table>
+        <tr>
+            <th>Event Type</th>
+            <th>Basic Package</th>
+            <th>Premium Package</th>
+        </tr>
+        <tr>
+            <td>Wedding</td>
+            <td>₹1,00,000</td>
+            <td>₹5,00,000</td>
+        </tr>
+        <tr>
+            <td>Birthday</td>
+            <td>₹25,000</td>
+            <td>₹75,000</td>
+        </tr>
+        <tr>
+            <td>Corporate</td>
+            <td>₹2,00,000</td>
+            <td>₹6,00,000</td>
+        </tr>
+    </table>
+</section>
+
+<section id="register">
+    <h2>Event Registration Form</h2>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="text" placeholder="Enter your email">
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password">
+
+        <label>Select Event Type:</label>
+        <select>
+            <option>Wedding</option>
+            <option>Birthday</option>
+            <option>Corporate</option>
+        </select>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <br><br>
+
+        <label>Services Required:</label><br>
+        <input type="checkbox"> Catering
+        <input type="checkbox"> Decoration
+        <input type="checkbox"> Photography
+
+        <br><br>
+
+        <label>Upload Reference File:</label>
+        <input type="file">
+
+        <label>Additional Message:</label>
+        <textarea rows="4"></textarea>
+
+        <br>
+
+        <button class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+
+    </form>
+</section>
+
+<footer>
+    © 2026 Royal Moments Event Management | Designed by Swetha
+</footer>
+
+</body>
+</html>
